@@ -24,23 +24,6 @@ api = "0.7"
     name = "BP_OPENTELEMETRY_ENABLED"
 
   [[metadata.dependencies]]
-    checksum = "sha256:5f9d1f10056ed2b246fbb19543519b8066cda23d6aff19022dbdb84402d6c3ab"
-    cpe = "cpe:2.3:a:open-telemetry:opentelemetry-java-agent:2.33.0:*:*:*:*:*:*:*"
-    id = "opentelemetry-java"
-    name = "OpenTelemetry Java Agent"
-    purl = "pkg:generic/opentelemetry-java@2.33.0"
-    sha256 = "5f9d1f10056ed2b246fbb19543519b8066cda23d6aff19022dbdb84402d6c3ab"
-    source = "https://github.com/open-telemetry/opentelemetry-java-instrumentation/archive/refs/tags/v2.33.0.tar.gz"
-    source-checksum = "sha256:6eea4dd0be7f24b7e05b33f80d1159fb36cfbbfedc3c01c4a5eb4a5483405f0e"
-    stacks = ["*"]
-    uri = "https://github.com/open-telemetry/opentelemetry-java-instrumentation/releases/download/v2.33.0/opentelemetry-javaagent.jar"
-    version = "2.33.0"
-
-    [[metadata.dependencies.licenses]]
-      type = "Apache-2.0"
-      uri = "https://github.com/open-telemetry/opentelemetry-java-instrumentation/blob/main/LICENSE"
-
-  [[metadata.dependencies]]
     checksum = "sha256:e43a270df53c6f423e0ab157be9c27ccc01d5dc3232e162fe54777573db2f149"
     cpe = "cpe:2.3:a:open-telemetry:opentelemetry-java-agent:2.33.1:*:*:*:*:*:*:*"
     id = "opentelemetry-java"
@@ -52,6 +35,23 @@ api = "0.7"
     stacks = ["*"]
     uri = "https://github.com/open-telemetry/opentelemetry-java-instrumentation/releases/download/v2.33.1/opentelemetry-javaagent.jar"
     version = "2.33.1"
+
+    [[metadata.dependencies.licenses]]
+      type = "Apache-2.0"
+      uri = "https://github.com/open-telemetry/opentelemetry-java-instrumentation/blob/main/LICENSE"
+
+  [[metadata.dependencies]]
+    checksum = "sha256:da44154cea128257779c8a782b9651fd7c0c6aa177cd3810f9a867ac8509555d"
+    cpe = "cpe:2.3:a:open-telemetry:opentelemetry-java-agent:2.34.0:*:*:*:*:*:*:*"
+    id = "opentelemetry-java"
+    name = "OpenTelemetry Java Agent"
+    purl = "pkg:generic/opentelemetry-java@2.34.0"
+    sha256 = "da44154cea128257779c8a782b9651fd7c0c6aa177cd3810f9a867ac8509555d"
+    source = "https://github.com/open-telemetry/opentelemetry-java-instrumentation/archive/refs/tags/v2.34.0.tar.gz"
+    source-checksum = "sha256:6cfb3a653ea934b8815e371a318ce1f653d10373906e9e342c65fc20c187fb65"
+    stacks = ["*"]
+    uri = "https://github.com/open-telemetry/opentelemetry-java-instrumentation/releases/download/v2.34.0/opentelemetry-javaagent.jar"
+    version = "2.34.0"
 
     [[metadata.dependencies.licenses]]
       type = "Apache-2.0"
